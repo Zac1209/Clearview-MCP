@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: clearview-mcp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: MCP_PATH_SECRET
+        generateValue: true
+      - key: CV_BASE_URL
+        sync: false
+      - key: CV_TOKEN_URL
+        sync: false
+      - key: CV_CLIENT_ID
+        sync: false
+      - key: CV_CLIENT_SECRET
+        sync: false
+      - key: CV_SCOPE
+        sync: false
+      - key: CV_AUTHORIZATION_KEY
+        sync: false
